@@ -14,7 +14,7 @@ try? multimeterInstrument?.write("MEASURE:SCALAR:VOLTAGE:DC?")
 let voltage = try? multimeterInstrument?.read(as: Double.self)
 ```
 
-If you want a delay between the two commands, specify that.
+If you want a delay between the two commands, specify that with `readDelay`.
 
 ```swift
 let voltage = try? multimeterInstrument?.query("MEASURE:SCALAR:VOLTAGE:DC?", as: Double.self, readDelay: 0.5)
@@ -27,8 +27,16 @@ If you want, say, 30 data points, there's a function for that.
 let voltages = try? multimeterInstrument?.query("MEASURE:VOLTAGE:DC?", as: Double.self, numberOfReads: 30)
 ```
 
-By default, a write/read pair will be sent a _maximum_ of every 500 ms. This, however, can be specified (say, every 50 ms instead).
+By default, a write/read pair will be sent a _maximum_ of every 500 ms. This, however, can be specified (say, every 50 ms instead) with `timeBetweenReads`.
 
 ```swift
 let voltages = try? multimeterInstrument?.query("MEASURE:VOLTAGE:DC?", as: Double.self, numberOfReads: 30, timeBetweenReads: 0.05)
 ```
+
+As one would expect, you can still use the `readDelay` parameter when querying multiple times.
+
+```swift
+let voltages = try? multimeterInstrument?.query("MEASURE:VOLTAGE:DC?", as: Double.self, numberOfReads: 30, timeBetweenReads: 0.05, readDelay: 0.001)
+```
+
+If `readDelay` is larger than `timeBetweenReads`, you will end up with a lot of `nil`s in the returned array. This is because if the query takes longer to execute than `timeBetweenReads`, then the _next_ query is skipped. This is because `timeBetweenReads` is really the _maximum_ time that a query can take to execute.
