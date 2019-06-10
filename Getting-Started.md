@@ -7,7 +7,7 @@ Install with:
 ```
 
 # Backend
-In order to work, SwiftVISA needs a VISA backend. Currently, there is only the NI-VISA backend, which can be downloaded from NI's [website](https://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html#305862)
+In order to work, SwiftVISA needs a VISA backend. Currently, there is only the NI-VISA backend, which can be downloaded from [NI's website](https://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html#305862).
 
 # HelloVISA
 To make your first SwiftVISA app, create a `HelloVISA.swift` file, with this:
