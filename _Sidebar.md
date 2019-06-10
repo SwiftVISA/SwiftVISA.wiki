@@ -1,7 +1,6 @@
 # Table of Contents
 
 [Home](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki)
-
 [Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started)
 
 MessageBasedInstrument
