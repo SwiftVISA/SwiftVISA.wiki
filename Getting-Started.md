@@ -18,4 +18,4 @@ let im = InstrumentManager.default
 print(im.resources)
 ```
 
-...and that's it!
+...and that's it! If you have any resources connected, they will be displayed.
