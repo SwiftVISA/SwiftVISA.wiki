@@ -40,3 +40,10 @@ let voltages = try? multimeterInstrument?.query("MEASURE:VOLTAGE:DC?", as: Doubl
 ```
 
 If `readDelay` is larger than `timeBetweenReads`, you will end up with a lot of `nil`s in the returned array. This is because if the query takes longer to execute than `timeBetweenReads`, then the _next_ query is skipped. This is because `timeBetweenReads` is really the _maximum_ time that a query can take to execute.
+
+## Advanced Usage
+If for some reason, the default `read()` doesn't work, then you can use `read_raw()` instead; which does nothing to the response except convert the buffer to a string (termination characters are _not_ stripped.)
+
+```swift
+
+```
