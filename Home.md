@@ -6,7 +6,7 @@ This is an open-sourced project to develop SwiftVISA -- a Swift wrapper for NI-V
    <img src="./logo.png" alt="SwiftVISALogo" width="300" height="300">
 </p>
 
-The Virtual Instrument Software Architecture (VISA) is a standard for configuring, programming, and troubleshooting instrumentation systems comprising GPIB, VXI, PXI, Serial, Ethernet, and/or USB interfaces.
+The Virtual Instrument Software Architecture (VISA) is a standard for configuring, programming, and troubleshooting instrumentation systems comprising GPIB, VXI, PXI, Serial, Ethernet, and/or USB interfaces. National Instruments wrote a C library called NI-VISA that implements this protocol. However, since C is a low-level language, SwiftVISA was created as a nice alternative.
 
 Read the [Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started) page to learn some of the basics of SwiftVISA, including installation and setup.
 
