@@ -5,7 +5,7 @@
 [Future Work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)
 
 **Instrument Manager**
-- [Using the instrument manager](https://github.com/SwiftVISA/SwiftVISA/wiki/Creating-an-Instrument)
+- [Using the instrument manager](https://github.com/SwiftVISA/SwiftVISA/wiki/Using-the-Instrument-Manager)
 
 **Instrument**
 
