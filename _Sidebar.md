@@ -8,6 +8,7 @@
 - [Creating Instruments](https://github.com/SwiftVISA/SwiftVISA/wiki/Creating-Instruments)
 
 **Instrument**
+- [Instrument Types](https://github.com/SwiftVISA/SwiftVISA/wiki/Instrument-Types)
 
 **MessageBasedInstrument**
 - [Introduction to Message Based Instruments](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/MessageBasedInstrument-Introduction)
