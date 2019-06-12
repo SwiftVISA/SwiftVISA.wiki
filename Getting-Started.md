@@ -1,13 +1,10 @@
 # Installation
 SwiftVISA is a front-end for the VISA library (think of it as a Swift analog to PyVisa.) It runs on Swift 5.
 
-Install with:
-```
-
-```
+Install by downloading the framework from the [Github releases](https://github.com/SwiftVISA/SwiftVISA/releases) page.
 
 # Backend
-In order to work, SwiftVISA needs a VISA backend. Currently, there is only the NI-VISA backend, which can be downloaded from [NI's website](https://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html#305862). Follow the installation instructions from NI.
+SwiftVISA currently ships with the compiled NI-VISA backend. There is currently no alternative (see future work).
 
 # HelloVISA
 To make your first SwiftVISA app, create a `HelloVISA.swift` file, with this:
