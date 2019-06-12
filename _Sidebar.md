@@ -1,7 +1,7 @@
 # Table of Contents
 
-[Home](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki)<br />
-[Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started)
+[Home](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki)<br>
+[Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started)<br>
 [Future Work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)
 
 Instrument
