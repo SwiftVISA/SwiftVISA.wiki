@@ -11,7 +11,7 @@
 
 **MessageBasedInstrument**
 - [Introduction to Message Based Instruments](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/MessageBasedInstrument-Introduction)
-- [Encoders and Decoders](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Decoding)
+- [Decoding](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Decoding)
 - [Reading and Writing Values](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Reading-and-Writing-Values)
 
 **RegisterBasedInstrument**
