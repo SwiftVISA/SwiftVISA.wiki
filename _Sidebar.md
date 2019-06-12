@@ -4,6 +4,9 @@
 [Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started)<br>
 [Future Work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)
 
+**Instrument Manager**
+- [Using in the instrument manager](https://github.com/SwiftVISA/SwiftVISA/wiki/Creating-an-Instrument)
+
 **Instrument**
 
 **MessageBasedInstrument**
