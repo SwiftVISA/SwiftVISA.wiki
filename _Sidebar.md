@@ -2,6 +2,7 @@
 
 [Home](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki)<br />
 [Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started)
+[Future Work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)
 
 Instrument
 
@@ -11,6 +12,3 @@ MessageBasedInstrument
 - [Reading and Writing Values](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Reading-and-Writing-Values)
 
 RegisterBasedInstrument
-
-
-
