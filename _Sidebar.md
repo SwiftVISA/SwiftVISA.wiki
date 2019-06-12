@@ -4,11 +4,12 @@
 [Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started)<br>
 [Future Work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)
 
-Instrument
+**Instrument**
 
-MessageBasedInstrument
+**MessageBasedInstrument**
 - [Introduction to Message Based Instruments](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/MessageBasedInstrument-Introduction)
 - [Encoders and Decoders](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Encoders-and-Decoders)
 - [Reading and Writing Values](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Reading-and-Writing-Values)
 
-RegisterBasedInstrument
+**RegisterBasedInstrument**
+- Not implemented.
