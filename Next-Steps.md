@@ -15,4 +15,9 @@ A future team should write an open-source replacement for the NI-VISA C framewor
 
 ## Full NI-VISA Implementation
 
-Currently, SwiftVisa does not support the full range of features that NI-VISA's C framework supports. A future team should finish implementing all of the functionality.
+Currently, SwiftVisa does not support the full range of features that NI-VISA's C framework supports. A future team should finish implementing all of the functionality. Notably:
+- Events are not implemented.
+- Non message based instruments (including instruments that are not register based either) are not implemented.
+- Many memory-based operations are not implemented.
+- Only PyVISA instrument types are added, not the full range of NI-VISA supported instruments.
+- Not all attributes are implemented.
