@@ -14,18 +14,18 @@ First verify that you have the latest version of Xcode installed. If you do not 
 
 1. Open Xcode
 2. Select "Create a new Xcode project"
-3. Select the macOS tab at the top of the sheet
-4. Select Cocoa App and press next 
+3. Select the "macOS" tab at the top of the sheet
+4. Select "Cocoa App" and press "Next"
 5. Type in "MyFirstSwiftVISAApp" for the product name
 6. Enter an organization name and identifier (these can be anything you want)
 7. Make sure that the "Use Storyboards" box is checked
-8. Once your sheet looks something like the image below, press next
+8. Once your sheet looks something like the image below, press "Next"
 
 <p align="center">
   <img src="https://github.com/SwiftVISA/SwiftVISA/blob/master/Wiki%20Resources/Xcode%20Project%20Screenshot.png" alt="Screenshot" width="731"/>
 </p>
 
-9. Choose a directory to place your project in and press create
+9. Choose a directory to place your project in and press "Create"
 10. Select the project file at the very top of the sidebar on the left (the item with the title "MyFirstSwiftVISAApp" and a blue icon next to it)
 11. Make sure the "General" tab is selected, and the first item under "Targets" is selected
 
