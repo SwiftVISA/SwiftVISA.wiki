@@ -6,6 +6,10 @@
 
 ### Tutorials
 
+- [Creating Your First Project](https://github.com/SwiftVISA/SwiftVISA/wiki/Creating-Your-First-Project)
+- [Using Instruments](https://github.com/SwiftVISA/SwiftVISA/wiki/Using-Instruments)
+- [Using Instrument Controllers](https://github.com/SwiftVISA/SwiftVISA/wiki/Using-Instrument-Controllers)
+- [Using Multithreading](https://github.com/SwiftVISA/SwiftVISA/wiki/Using-Multithreading)
 
 ### Reference
 
