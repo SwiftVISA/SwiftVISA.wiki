@@ -21,8 +21,24 @@ First verify that you have the latest version of Xcode installed. If you do not 
 7. Make sure that the "Use Storyboards" box is checked
 8. Once your sheet looks something like the image below, press next
 
-![Image](https://github.com/SwiftVISA/SwiftVISA/blob/master/Wiki%20Resources/Xcode%20Project%20Screenshot.png)
-
 <p align="center">
   <img src="https://github.com/SwiftVISA/SwiftVISA/blob/master/Wiki%20Resources/Xcode%20Project%20Screenshot.png" alt="Screenshot" width="731"/>
 </p>
+
+9. Choose a directory to place your project in and press create
+10. Select the project file at the very top of the sidebar on the left (the item with the title "MyFirstSwiftVISAApp" and a blue icon next to it)
+11. Make sure the "General" tab is selected, and the first item under "Targets" is selected
+
+<p align="center">
+  <img src="https://github.com/SwiftVISA/SwiftVISA/blob/master/Wiki%20Resources/Xcode%20Project%20Screenshot%202.png" alt="Screenshot" width="1072"/>
+</p>
+
+12. Scroll down to where it says "Embed Binary Frameworks"
+13. Click the plus icon and select "Add Other…"
+14. Navigate to your downloads directory, select the SwiftVISA.framework file, and click "Open"
+15. Make sure that the "Copy items if needed" box is checked and click "Finish"
+16. Open the "ViewController.swift" file
+17. Under the line `import Cocoa` add the line `import SwiftVISA`
+18. Press the run button in the window's toolbar
+
+Congratulations! You have just ran your first app using SwiftVISA!
