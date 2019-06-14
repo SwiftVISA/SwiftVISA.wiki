@@ -6,7 +6,7 @@ Install by downloading the framework from the [Github releases](https://github.c
 # Backend
 The SwiftVISA Framework currently ships with the compiled NI-VISA backend. There is currently no alternative (see [future work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)).
 
-If you are compiling SwiftVISA yourself, you will need to use at least version 18.0 of the VISA.framework
+If you are compiling SwiftVISA yourself, you will need to use at least version 18.0 of the VISA.framework (download: http://www.ni.com/en-us/support/downloads/drivers/download.ni-visa.html#305862).
 
 # HelloVISA
 To make your first SwiftVISA app, create a `HelloVISA.swift` file, with this:
