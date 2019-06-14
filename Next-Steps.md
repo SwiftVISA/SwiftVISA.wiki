@@ -22,6 +22,6 @@ Currently, SwiftVisa does not support the full range of features that NI-VISA's 
 - Only PyVISA instrument types are added, not the full range of NI-VISA supported instruments.
 - Not all attributes are implemented.
 
-## Little Things
+## Documentation
 - Make a script that compiles the Jazzy docs and uploads them to the GitHub Pages repository
 - Move the docs away from the GitHub wiki (which is incredibly rudimentary) onto the Github pages (would require some web design.)
