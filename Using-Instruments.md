@@ -23,6 +23,7 @@ class ViewController: NSViewController {
         do {
             let identifier = "/* Replace this comment with your resource identifier */"
             let instrument = try InstrumentManager.default?.makeInstrument(identifier: identifier)
+            self.instrument = instrument
         } catch {
             print(error)
         }
@@ -51,4 +52,20 @@ func getIdentifier() {
 }
 ```
 
-Then, call this function at the end of your `viewDidLoad()` method. After adding this code, you should see two errors generated. Why is this happening? Because VISA supports many different types of instruments, each with different communication protocols and features, when you make an instrument from the resource manager, SwiftVISA only knows that it is some type of instrument and only provides access to functionality that is available to *every* type of instrument. Because we are using
+Then, call this function at the end of your `viewDidLoad()` method. After adding this code, you should see two errors generated. Why is this happening? Because VISA supports many different types of instruments, each with different communication protocols and features, when you make an instrument from the resource manager, SwiftVISA only knows that it is some type of instrument and only provides access to functionality that is available to *every* type of instrument. Many instruments are able to communicate by sending and receiving ASCII strings, which is what we are trying to achieve. These instruments are called *message based instruments* and all adhere to the `MessageBasedInstrument` protocol. In order to use the functionality of `MessageBasedInstrument` we must cast our instrument. Change the line
+```swift
+self.instrument = instrument
+```
+to
+```swift
+self.instrument = instrument as? MessageBasedInstrument
+```
+and the line
+```swift
+var instrument: Instrument?
+```
+to
+```swift
+var instrument: MessageBasedInstrument?
+```
+Your code should now build without any errors.
