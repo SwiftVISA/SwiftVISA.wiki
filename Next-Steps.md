@@ -24,4 +24,4 @@ Currently, SwiftVisa does not support the full range of features that NI-VISA's 
 
 ## Little Things
 - Make a script that compiles the Jazzy docs and uploads them to the GitHub Pages repository
-- 
+- Move the docs away from the GitHub wiki (which is incredibly rudimentary) onto the Github pages (would require some web design.)
