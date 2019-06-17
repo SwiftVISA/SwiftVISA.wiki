@@ -1,6 +1,6 @@
 # Using Instruments
 
-VISA Supports a variety of instruments, all of which have different features that they support.
+VISA supports a variety of instruments, all of which have different features that they support.
 Currently SwiftVISA only supports USB instruments, however other [instrument types](https://github.com/SwiftVISA/SwiftVISA/wiki/Instrument-Types) will be added in the future.
 This tutorial will walk you through connecting to a USB instrument and reading/writing values to it.
 
@@ -68,4 +68,4 @@ to
 ```swift
 var instrument: MessageBasedInstrument?
 ```
-Your code should now build without any errors.
+Your code should now build without any errors. Run your application and you should see your instrument's identifier printed to the console. Congratulations! You have build your first app using SwiftVISA.
