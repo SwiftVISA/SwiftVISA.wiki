@@ -17,7 +17,7 @@
 
 ## Reference
 
-- [API Documentation](https://swiftvisa.github.io)
+[API Documentation](https://swiftvisa.github.io)
 
 **Instrument Manager**
 - [Creating Instruments](https://github.com/SwiftVISA/SwiftVISA/wiki/Creating-Instruments)
