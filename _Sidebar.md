@@ -4,14 +4,18 @@
 [Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started)<br>
 [Future Work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)
 
-**Tutorials**
+## Tutorials
 
 - [Creating Your First Project](https://github.com/SwiftVISA/SwiftVISA/wiki/Creating-Your-First-Project)
 - [Using Instruments](https://github.com/SwiftVISA/SwiftVISA/wiki/Using-Instruments)
-- [Using Instrument Controllers](https://github.com/SwiftVISA/SwiftVISA/wiki/Using-Instrument-Controllers)
 - [Using Multithreading](https://github.com/SwiftVISA/SwiftVISA/wiki/Using-Multithreading)
 
-**Reference**
+## Best Practices
+
+- [Instrument Controllers](https://github.com/SwiftVISA/SwiftVISA/wiki/Instrument-Controllers)
+- [Instrument Delegates](https://github.com/SwiftVISA/SwiftVISA/wiki/Instrument-Delegates)
+
+## Reference
 
 - [API Documentation](https://swiftvisa.github.io)
 
