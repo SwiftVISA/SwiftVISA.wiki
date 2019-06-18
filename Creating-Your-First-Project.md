@@ -37,8 +37,14 @@ First verify that you have the latest version of Xcode installed. If you do not 
 13. Click the plus icon and select "Add Other…"
 14. Navigate to your downloads directory, select the SwiftVISA.framework file, and click "Open"
 15. Make sure that the "Copy items if needed" box is checked and click "Finish"
-16. Open the "ViewController.swift" file
-17. Under the line `import Cocoa` add the line `import SwiftVISA`
+16. Click the Capabilities tab and turn off app sandboxing
+
+<p align="center">
+  <img src="https://github.com/SwiftVISA/SwiftVISA/blob/master/Wiki%20Resources/App%20Sandbox.png" alt="Screenshot" width="1072"/>
+</p>
+
+17. Open the "ViewController.swift" file
+18. Under the line `import Cocoa` add the line `import SwiftVISA`
 18. Press the run button in the window's toolbar
 
 Congratulations! You have just ran your first app using SwiftVISA!
