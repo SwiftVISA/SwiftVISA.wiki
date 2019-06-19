@@ -10,4 +10,4 @@ The Virtual Instrument Software Architecture (VISA) is a standard for configurin
 
 Read the [Getting Started](https://github.com/HildrethCSMFieldSession/SwiftVISA/wiki/Getting-Started) page to learn some of the basics of SwiftVISA, including installation and setup.
 
-Want a JavaDocs-style API to look through? Visit the [online page](swiftvisa.github.io)!
+Want an Apple-style API to look through? Visit the [online page](swiftvisa.github.io)!
