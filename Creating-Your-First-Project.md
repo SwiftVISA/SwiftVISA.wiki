@@ -1,10 +1,12 @@
 # Creating Your First Project
 
-**Note:** SwiftVISA currently is only compatible with macOS 10.14 (Mojave) and higher.
+**Note:** SwiftVISA currently is only compatible with macOS 10.14 (Mojave) and higher and NI-VISA 18.0 and higher.
 
 ## Downloading the Framework
 
-To get started, you must first download the SwiftVISA framework. The latest release can be found under the releases tab above, or by clicking [here](https://github.com/SwiftVISA/SwiftVISA/releases).
+To get started make sure you have NI-VISA 18.0 or higher installed.
+
+Then download the SwiftVISA framework. The latest release can be found under the releases tab above, or by clicking [here](https://github.com/SwiftVISA/SwiftVISA/releases).
 
 After downloading, unzip the folder, and open the contents. There should be a single file called "SwiftVISA.framework".
 
