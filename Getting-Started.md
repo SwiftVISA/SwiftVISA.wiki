@@ -22,3 +22,6 @@ print(im.resources)
 ```
 
 ...and that's it! If you have any resources connected, they will be displayed.
+
+# Example Application
+Go to the Hildreth Group's [Resistivity Utility](https://github.com/seeaya/Resistivity-Utility) written by [Connor](https://github.com/orgs/SwiftVISA/people/seeaya) to look at a full-feature application made using SwiftVISA.  This application uses SwiftVISA to communicate to a Keysight 34420A Nano-volt/Micro-Ohm meter connected to 4 point-probe station so that we can automate 4-point resistance measurements and resistivity calculations. 
