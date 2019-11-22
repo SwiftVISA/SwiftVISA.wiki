@@ -3,7 +3,9 @@ SwiftVISA is a front-end for the VISA library (think of it as a Swift analog to 
 
 Install by downloading the framework from the [Github releases](https://github.com/SwiftVISA/SwiftVISA/releases) page.
 
-Note, based upon the location of your VISA.framework, you might need to compile the SwiftVISA framework yourself.
+Note, based upon the location of your VISA.framework, you might need to compile the SwiftVISA framework yourself.  
+
+App Sandbox must be turned off to use SwiftVISA.  We haven't yet figured out what settings need to be changed in order for SwiftVISA to be compliant with App Sandbox.
 
 # Backend
 The SwiftVISA Framework currently ships with the compiled NI-VISA backend. There is currently no alternative (see [future work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)).
