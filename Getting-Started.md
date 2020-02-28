@@ -7,6 +7,8 @@ Note, based upon the location of your VISA.framework, you might need to compile 
 
 App Sandbox must be turned off to use SwiftVISA.  We haven't yet figured out what settings need to be changed in order for SwiftVISA to be compliant with App Sandbox.
 
+Disable Library Validation must be turned on to use the VISA library.  This setting can be found in XCode v.11.3 under Signing & Capabilities → Hardened Runtime → Runtime Exceptions.  This "Allows an application to load plug-ins or frameworks signed by other developers."
+
 # Backend
 The SwiftVISA Framework currently ships with the compiled NI-VISA backend. There is currently no alternative (see [future work](https://github.com/SwiftVISA/SwiftVISA/wiki/Next-Steps)).
 
