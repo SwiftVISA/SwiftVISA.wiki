@@ -20,7 +20,8 @@ To make your first SwiftVISA app, create a `HelloVISA.swift` file, with this:
 import SwiftVISA
 
 let im = InstrumentManager.default
-print(im.resources)
+let multimeter = try? InstrumentManager.makeInstrument("USB0::0x0957::0x1A07::MY53205040::0::INSTR") as? MessageBasedInstrument
+print(try? multimeter?.query("MEASURE:SCALAR:VOLTAGE:DC?", as: Double.self))
 ```
 
 ...and that's it! If you have any resources connected, they will be displayed.
